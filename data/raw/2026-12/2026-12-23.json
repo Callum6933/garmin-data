@@ -7220,7 +7220,7 @@
   "includesWellnessData": true,
   "intensityMinutesGoal": 150,
   "lastSevenDaysAvgRestingHeartRate": 52,
-  "lastSyncTimestampGMT": "2026-12-22T22:45:21.166",
+  "lastSyncTimestampGMT": null,
   "latestRespirationTimeGMT": "2026-12-22T22:45:00.0",
   "latestRespirationValue": 15.0,
   "latestSpo2": null,
