@@ -65,7 +65,7 @@
   "includesWellnessData": true,
   "intensityMinutesGoal": 150,
   "lastSevenDaysAvgRestingHeartRate": null,
-  "lastSyncTimestampGMT": "2026-12-24T16:46:11.911",
+  "lastSyncTimestampGMT": null,
   "latestSpo2": null,
   "latestSpo2ReadingTimeGmt": null,
   "latestSpo2ReadingTimeLocal": null,
