@@ -3,8 +3,11 @@
 Free, automatic daily export of my Garmin Connect data to CSV, using GitHub Actions
 and the open-source [`garminconnect`](https://github.com/cyberjunky/python-garminconnect) library.
 
-Runs at about 9 AM and 6 PM NZ time. Each run re-fetches the last 3 days (late watch syncs)
-and backfills any gap. The first run backfills 60 days.
+Runs four times daily on a UTC schedule: morning (~9:00 AM NZDT / 8:00 AM NZST), afternoon
+(3:15 PM and 4:15 PM NZDT / 2:15 PM and 3:15 PM NZST, giving Google Sheets `IMPORTDATA` time
+to refresh before 4:30 PM NZ time year-round), and evening (~6:00 PM NZDT / 5:00 PM NZST).
+Each run re-fetches the last 3 days (late watch syncs) and backfills any gap. The first run
+backfills 60 days.
 
 ## Files
 - `data/daily.csv`: one row per day: sleep (hours, stages, score), HRV, resting HR, stress,

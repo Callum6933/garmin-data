@@ -2,9 +2,11 @@ name: Garmin daily export
 
 on:
   schedule:
-    # Times are UTC. 20:00 UTC = 9 AM NZ (summer), 05:00 UTC = 6 PM NZ (summer).
-    - cron: "0 20 * * *"
-    - cron: "0 5 * * *"
+    # Times are UTC (NZDT = UTC+13 summer, NZST = UTC+12 winter).
+    - cron: "0 20 * * *"  # 9:00 AM NZDT / 8:00 AM NZST (morning)
+    - cron: "15 2 * * *"  # 3:15 PM NZDT / 2:15 PM NZST (afternoon — buffer before 4:30 PM in summer)
+    - cron: "15 3 * * *"  # 4:15 PM NZDT / 3:15 PM NZST (afternoon — buffer before 4:30 PM in winter)
+    - cron: "0 5 * * *"   # 6:00 PM NZDT / 5:00 PM NZST (evening end-of-day totals)
   workflow_dispatch:
     inputs:
       start_date:
